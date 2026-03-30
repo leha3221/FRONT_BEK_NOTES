@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#4285f4">
+  <link rel="apple-touch-icon" href="/icons/icon-152x152.png">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заметки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" href="icons/favicon.ico" sizes="16x16" type="image/ico">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="tag">Офлайн-приложение</div>
+    <h1>Мои<br><span>заметки</span></h1>
+  </header>
+
+  <div id="status-bar">
+    <div id="status-dot"></div>
+    <span id="status-text">Проверка соединения…</span>
+  </div>
+
+  <form id="note-form">
+    <input id="note-input" type="text" placeholder="Добавить заметку или задачу…" autocomplete="off" required>
+    <button type="submit">+ Добавить</button>
+  </form>
+
+  <div id="stats">
+    <div class="stat-card">
+      <span class="stat-label">Всего</span>
+      <span class="stat-value" id="stat-total">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Выполнено</span>
+      <span class="stat-value" id="stat-done">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Осталось</span>
+      <span class="stat-value" id="stat-left">0</span>
+    </div>
+  </div>
+
+  <div id="filter-tabs">
+    <button class="tab-btn active" data-filter="all">Все</button>
+    <button class="tab-btn" data-filter="active">Активные</button>
+    <button class="tab-btn" data-filter="done">Выполненные</button>
+  </div>
+
+  <ul id="notes-list"></ul>
+
+  <div id="empty-state">
+    <div class="big-icon">📋</div>
+    <p>Здесь пока пусто.<br>Добавьте первую заметку выше!</p>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
