@@ -1,0 +1,42 @@
+<div class="home-content">
+
+  <form id="note-form">
+    <input id="note-input" type="text" placeholder="Добавить заметку или задачу…" autocomplete="off" required>
+    <button type="submit">+ Добавить</button>
+  </form>
+
+  <form id="reminder-form" style="margin-top: 1rem; display: flex; gap: 8px; flex-wrap: wrap;">
+    <input style="flex: 2;" type="text" id="reminder-text" placeholder="Текст напоминания" required>
+    <input style="flex: 1;" type="datetime-local" id="reminder-time" required>
+    <button type="submit">+ С напоминанием</button>
+  </form>
+
+  <div id="stats">
+    <div class="stat-card">
+      <span class="stat-label">Всего</span>
+      <span class="stat-value" id="stat-total">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Выполнено</span>
+      <span class="stat-value" id="stat-done">0</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">Осталось</span>
+      <span class="stat-value" id="stat-left">0</span>
+    </div>
+  </div>
+
+  <div id="filter-tabs">
+    <button class="tab-btn active" data-filter="all">Все</button>
+    <button class="tab-btn" data-filter="active">Активные</button>
+    <button class="tab-btn" data-filter="done">Выполненные</button>
+  </div>
+
+  <ul id="notes-list"></ul>
+
+  <div id="empty-state">
+    <div class="big-icon">📋</div>
+    <p>Здесь пока пусто.<br>Добавьте первую заметку выше!</p>
+  </div>
+
+</div>
